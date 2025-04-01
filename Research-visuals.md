@@ -1,0 +1,1 @@
+Here are visuals linked to my researches
