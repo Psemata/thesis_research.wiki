@@ -1,4 +1,5 @@
 - [Method](https://github.com/Psemata/thesis_research/wiki/Method)
+   - [Gestures & postures](https://github.com/Psemata/thesis_research/wiki/Gestures-&-Postures)
 - [Data](https://github.com/Psemata/thesis_research/wiki/Data)
 - [Inspiration](https://github.com/Psemata/thesis_research/wiki/Inspiration)
 - [Output](https://github.com/Psemata/thesis_research/wiki/Output)
