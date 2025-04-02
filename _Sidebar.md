@@ -3,7 +3,7 @@
 - [Data](https://github.com/Psemata/thesis_research/wiki/Data)
 - [Inspiration](https://github.com/Psemata/thesis_research/wiki/Inspiration)
   - [Terms & topics](https://github.com/Psemata/thesis_research/wiki/Terms-&-Topics)
-  - [Thesis' questions](https://github.com/Psemata/thesis_research/wiki/Thesis-questions)
+  - [Thesis' questions](https://github.com/Psemata/thesis_research/wiki/Thesis'-questions)
   - [Academic resources](https://github.com/Psemata/thesis_research/wiki/Academic-resources)
   - [Research visuals](https://github.com/Psemata/thesis_research/wiki/Research-visuals)
 - [Output](https://github.com/Psemata/thesis_research/wiki/Output)
