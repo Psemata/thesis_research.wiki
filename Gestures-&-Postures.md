@@ -4,6 +4,8 @@ I went to the Ethnographic Museum of Geneva and did some drawings.
 
 ## Drawings
 
+![Gestures & postures](https://github.com/Psemata/thesis_research/blob/main/method/gestures.png)
+
 ## Notes
 
 ### Context
