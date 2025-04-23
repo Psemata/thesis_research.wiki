@@ -1,1 +1,10 @@
-Here are potential questions for my master's thesis
+- How can museums utilize media to effectively motivate and engage visitors in the learning process?
+- In what ways can the design and spatial organization of a museum encourage autonomous learning among visitors?
+- What role does interactive design play in fostering curiosity and self-directed exploration in museum environments?
+- To what extent can personalized digital media enhance the educational impact of museum visits?
+- In what ways can participatory exhibits empower visitors to become co-creators of knowledge?
+- How can museums harness media to foster intrinsic motivation and inspire self-directed learning among visitors?
+- In what ways can the spatial and experiential design of a museum replace traditional classroom learning by cultivating personal motivation to explore and understand?
+- How can museum design tap into the psychology of intrinsic motivation to encourage exploration, discovery, and learning?
+- How can interactive technologies in museums empower visitors to take ownership of their learning journeys?
+- How can museums foster “learning for the joy of it” in ways that mirror the satisfaction of learning through personal research or discovery?
