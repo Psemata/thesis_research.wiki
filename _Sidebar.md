@@ -1,5 +1,5 @@
 - [Researches](https://github.com/Psemata/thesis_research/wiki/Researches)
-  - [Musée d'ethnographie de Genève](https://github.com/Psemata/thesis_research/wiki/Gestures-&-Postures)
+  - [Musée d'ethnographie de Genève](https://github.com/Psemata/thesis_research/wiki/Mus%C3%A9e-d'ethnographie-de-Gen%C3%A8ve)
 - [Data](https://github.com/Psemata/thesis_research/wiki/Data)
 - [Inspiration](https://github.com/Psemata/thesis_research/wiki/Inspiration)
   - [Terms & topics](https://github.com/Psemata/thesis_research/wiki/Terms-&-Topics)
