@@ -21,7 +21,7 @@
 ![What is a Museum](https://github.com/Psemata/thesis_research/blob/main/method/what_is_a_museum.jpeg)
 ![What is a museum](https://github.com/Psemata/thesis_research/blob/main/method/what_is_a_museum_2.jpeg)
 
-## Videos
+## Vidéos
 
 [Installation - 1](https://youtube.com/shorts/JdO-OQ9aUpw?feature=share)
 [Installation - 2](https://youtube.com/shorts/h-IZrlykfmU?feature=share)
