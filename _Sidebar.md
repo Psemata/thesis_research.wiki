@@ -7,4 +7,5 @@
   - [Thesis' questions](https://github.com/Psemata/thesis_research/wiki/Thesis'-questions)
   - [Academic resources](https://github.com/Psemata/thesis_research/wiki/Academic-resources)
   - [Research visuals](https://github.com/Psemata/thesis_research/wiki/Research-visuals)
+  - [Intentions](https://github.com/Psemata/thesis_research/wiki/Intention)
 - [Output](https://github.com/Psemata/thesis_research/wiki/Output)
