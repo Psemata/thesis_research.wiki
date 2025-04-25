@@ -23,5 +23,5 @@
 
 ## Vidéos
 
-[Installation - 1](https://youtube.com/shorts/JdO-OQ9aUpw?feature=share)
-[Installation - 2](https://youtube.com/shorts/h-IZrlykfmU?feature=share)
+- [Installation - 1](https://youtube.com/shorts/JdO-OQ9aUpw?feature=share)
+- [Installation - 2](https://youtube.com/shorts/h-IZrlykfmU?feature=share)
