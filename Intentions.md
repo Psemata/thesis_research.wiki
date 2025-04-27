@@ -8,6 +8,8 @@ I also plan to refocus and center my thesis' question to have a more concrete an
 
 ## Questions
 
+### Thesis' questions
+
 - How can museums utilize media to effectively motivate and engage visitors in the learning process?
 - In what ways can the design and spatial organization of a museum encourage autonomous learning among visitors?
 - What role does interactive design play in fostering curiosity and self-directed exploration in museum environments?
@@ -18,6 +20,14 @@ I also plan to refocus and center my thesis' question to have a more concrete an
 - How can museum design tap into the psychology of intrinsic motivation to encourage exploration, discovery, and learning?
 - How can interactive technologies in museums empower visitors to take ownership of their learning journeys?
 - How can museums foster “learning for the joy of it” in ways that mirror the satisfaction of learning through personal research or discovery?
+
+### Other questions
+
+- What are the possible format of the master thesis ? Is the only possibility a book divided in chapter or can we be creative ?
+- When should we start writing ?
+- How much is enough data ?
+- I don't even know where to start on what to write
+- After my researches, I found that my topic is already researched and explored a lot ; do I need to change it ?
 
 ## Methods
 
