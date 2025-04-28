@@ -21,7 +21,7 @@ I also plan to refocus and center my thesis' question to have a more concrete an
 - How can interactive technologies in museums empower visitors to take ownership of their learning journeys?
 - How can museums foster “learning for the joy of it” in ways that mirror the satisfaction of learning through personal research or discovery?
 
-### Other questions
+### Other questions
 
 - What are the possible format of the master thesis ? Is the only possibility a book divided in chapter or can we be creative ?
 - When should we start writing ?
