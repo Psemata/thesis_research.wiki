@@ -18,6 +18,7 @@ Here is a list of terms & topics related to my thesis
 
 - Museums are privileged places
 - If you go to a museum, you go there to learn already
+- It is a place where every people should be able to learn and since every person has different "best" condition and it can be chaotic
 
 ## Details 
 
