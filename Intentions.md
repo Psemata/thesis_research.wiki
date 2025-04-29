@@ -28,6 +28,7 @@ I also plan to refocus and center my thesis' question to have a more concrete an
 - How much is enough data ?
 - I don't even know where to start on what to write
 - After my researches, I found that my topic is already researched and explored a lot ; do I need to change it ?
+- All these documents I found are really long to read, do I read all of it ?
 
 ## Methods
 
