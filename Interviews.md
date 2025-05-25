@@ -2,7 +2,7 @@
 
 To understand how the Museum's design, scenography, and interactive strategies aim to motivate learning, spark curiosity, and support autonomous exploration.
 
-### Laténium
+### Laténium
 
 #### N°1
 
