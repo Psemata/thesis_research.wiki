@@ -1,3 +1,5 @@
+## First questions
+
 - How can museums utilize media to effectively motivate and engage visitors in the learning process?
 - In what ways can the design and spatial organization of a museum encourage autonomous learning among visitors?
 - What role does interactive design play in fostering curiosity and self-directed exploration in museum environments?
@@ -8,3 +10,10 @@
 - How can museum design tap into the psychology of intrinsic motivation to encourage exploration, discovery, and learning?
 - How can interactive technologies in museums empower visitors to take ownership of their learning journeys?
 - How can museums foster “learning for the joy of it” in ways that mirror the satisfaction of learning through personal research or discovery?
+
+## Thesis questions definition
+- How can scenography and interactive media in museums be designed to stimulate intrinsic motivation and foster self-directed learning, even in visitors initially uninterested in the subject matter?
+- What design strategies can archaeological museums use to awaken curiosity and motivate learning in visitors who may not be initially engaged by historical content?
+- In what ways can the spatial, visual, and interactive design of a museum — as a “democratic surround” — encourage autonomous learning and a deeper desire to know?
+- How can museum installations be designed to trigger personal learning instincts by transforming passive observation into active exploration?
+
