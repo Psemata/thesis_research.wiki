@@ -17,3 +17,8 @@
 - In what ways can the spatial, visual, and interactive design of a museum — as a “democratic surround” — encourage autonomous learning and a deeper desire to know?
 - How can museum installations be designed to trigger personal learning instincts by transforming passive observation into active exploration?
 
+### Aspects to be studied
+- Comparative experiences: What differentiates a self-motivated learning experience in a museum from a classroom or a Wikipedia rabbit hole?
+- Types of interaction: What kinds of interactive installations (sensory, tactile, digital) best trigger the motivation to learn?
+- Emotional and narrative impact: How do emotional connections (through narrative, immersion, etc.) fuel curiosity?
+- Design affordances: What visual or spatial affordances (e.g., openness, ambiguity, immersion) encourage exploration?
