@@ -1,4 +1,4 @@
-- [Method](https://github.com/Psemata/thesis_research/wiki/Researches)
+- [Method](https://github.com/Psemata/thesis_research/wiki/Method)
   - [Terms & topics](https://github.com/Psemata/thesis_research/wiki/Terms-&-Topics)
   - [Thesis' questions](https://github.com/Psemata/thesis_research/wiki/Thesis'-questions)
   - [Intentions](https://github.com/Psemata/thesis_research/wiki/Intentions)
