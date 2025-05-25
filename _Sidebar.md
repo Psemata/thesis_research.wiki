@@ -2,6 +2,7 @@
   - [Terms & topics](https://github.com/Psemata/thesis_research/wiki/Terms-&-Topics)
   - [Thesis' questions](https://github.com/Psemata/thesis_research/wiki/Thesis'-questions)
   - [Intentions](https://github.com/Psemata/thesis_research/wiki/Intentions)
+  - [Methodology](https://github.com/Psemata/thesis_research/wiki/Methodology)
 - [Data](https://github.com/Psemata/thesis_research/wiki/Data)
   - [Musée d'ethnographie de Genève](https://github.com/Psemata/thesis_research/wiki/Mus%C3%A9e-d'ethnographie-de-Gen%C3%A8ve)
   - [Musée d'histoire naturelle de Neuchâtel](https://github.com/Psemata/thesis_research/wiki/Mus%C3%A9e-d'histoire-naturelle-de-Neuch%C3%A2tel)
