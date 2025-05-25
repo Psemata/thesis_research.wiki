@@ -11,7 +11,7 @@
 - How can interactive technologies in museums empower visitors to take ownership of their learning journeys?
 - How can museums foster “learning for the joy of it” in ways that mirror the satisfaction of learning through personal research or discovery?
 
-## Thesis questions definition
+## Further definition
 - How can scenography and interactive media in museums be designed to stimulate intrinsic motivation and foster self-directed learning, even in visitors initially uninterested in the subject matter?
 - What design strategies can archaeological museums use to awaken curiosity and motivate learning in visitors who may not be initially engaged by historical content?
 - In what ways can the spatial, visual, and interactive design of a museum — as a “democratic surround” — encourage autonomous learning and a deeper desire to know?
@@ -22,3 +22,6 @@
 - Types of interaction: What kinds of interactive installations (sensory, tactile, digital) best trigger the motivation to learn?
 - Emotional and narrative impact: How do emotional connections (through narrative, immersion, etc.) fuel curiosity?
 - Design affordances: What visual or spatial affordances (e.g., openness, ambiguity, immersion) encourage exploration?
+
+## Thesis' title idea
+A vessel named Curiosity: Interactive Scenography as a Catalyst for Autonomous Learning at the Laténium
