@@ -6,6 +6,7 @@
 - [Data](https://github.com/Psemata/thesis_research/wiki/Data)
   - [Musée d'ethnographie de Genève](https://github.com/Psemata/thesis_research/wiki/Mus%C3%A9e-d'ethnographie-de-Gen%C3%A8ve)
   - [Musée d'histoire naturelle de Neuchâtel](https://github.com/Psemata/thesis_research/wiki/Mus%C3%A9e-d'histoire-naturelle-de-Neuch%C3%A2tel)
+  - [Laténium - 1st Visit](https://github.com/Psemata/thesis_research/wiki/Lat%C3%A9nium-%E2%80%90-1st-Visit)
   - [Interviews](https://github.com/Psemata/thesis_research/wiki/Interviews)
 - [Inspiration](https://github.com/Psemata/thesis_research/wiki/Inspiration)
   - [Academic resources](https://github.com/Psemata/thesis_research/wiki/Academic-resources)
