@@ -33,3 +33,45 @@ To understand how the Museum's design, scenography, and interactive strategies a
 23. Qu'est-ce que vous voudriez changer dans l'exposition permanente du Laténium ?
 24. Est-ce que, selon vous, il devient nécessaire d'ajouter et d'incorporer des technologies et des interactions numériques aux musées pour permettre de mieux en transmettre ces connaissances ?
 25. Est-ce que vous pensez que la perte d'attention des gens de nos jours affectent la "popularité" et la fréquentation des musées comme le laténium ?
+
+##### Final questions
+
+1. Pouvez-vous vous présenter et expliquer votre rôle au sein du Laténium ?
+→ Comment en êtes-vous arrivée à travailler ici ?
+→ En quoi consiste concrètement votre travail au quotidien ?
+
+2. Comment a été conçue l’exposition permanente du Laténium, en particulier sur le plan scénographique ?
+→ Quels étaient les choix majeurs en termes de narration, matériaux, parcours ?
+→ Est-elle amenée à évoluer prochainement ? Si oui, dans quelle direction ?
+
+3. Quels types de publics fréquentez-vous le plus au Laténium ?
+→ Quelles sont les tranches d’âge les plus représentées ?
+→ Avez-vous remarqué des différences dans les modes d’engagement selon les profils (enfants, adultes, touristes…) ?
+
+4. Selon vous, comment un musée comme le Laténium peut-il éveiller la curiosité chez des visiteurs qui ne sont pas initialement intéressés par l’archéologie ou l’histoire ?
+→ Avez-vous des exemples de dispositifs ou de moments qui “déclenchent” cet intérêt ?
+→ Observez-vous des transformations d'attitude au cours de la visite ?
+
+5. La motivation à apprendre — surtout de manière autonome — est-elle un objectif pris en compte dans vos expositions ?
+→ Comment cela se traduit-il dans les contenus ou l’organisation spatiale ?
+→ Voyez-vous le musée comme un lieu d’auto-éducation ?
+
+6. Quel rôle joue la scénographie dans l’expérience de visite au Laténium ?
+→ Y a-t-il des ruptures ou contrastes voulus pour provoquer des réactions ?
+→ Comment avez-vous pensé l’organisation de la visite (ex. : boucle temporelle du plus récent au plus ancien) ?
+
+7. Comment les dispositifs interactifs et numériques s’intègrent-ils dans votre stratégie de médiation ?
+→ Observez-vous une différence d’engagement entre les dispositifs traditionnels et interactifs ?
+→ Avez-vous des projets pour intégrer de nouvelles formes d’interactivité ou de participation ?
+
+8. Quelles formes d’“apprentissage invisible” ou ludique observez-vous dans le musée ?
+→ Par exemple : jeu, exploration, manipulation…
+→ Le plaisir de la découverte est-il un moteur central selon vous ?
+
+9. En quoi, selon vous, le musée se distingue-t-il d’un lieu d’apprentissage plus classique comme l’école ?
+→ Y a-t-il des leçons que l’école pourrait tirer du musée, ou inversement ?
+→ Est-ce que le cadre non contraint permet un autre type de rapport au savoir ?
+
+10. Comment envisagez-vous le futur du Laténium face aux évolutions du public et des pratiques numériques ?
+→ La culture numérique influence-t-elle vos choix ?
+→ Y a-t-il quelque chose que vous souhaiteriez que les designers ou chercheurs comprennent mieux sur la manière dont on apprend réellement dans un musée ?
