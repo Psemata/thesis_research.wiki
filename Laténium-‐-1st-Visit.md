@@ -45,3 +45,21 @@
 
 - There are small models / miniatures displayed inside pillars where the visitor has to look inside a small window to look at it which upscale the whole view ; it works really well
 
+### Museum visit software
+
+- There are, at some point in the exhibition, installations which let visitors visit the museum virtually using an old software which is not that clear to understand
+- This is very much like a museumception, I don't really understand the point to have a visit inside a visit
+
+### Interactions
+
+- There are some interactions which are kind of strange without explanation, I felt a bit lost on what to do
+
+### Installations
+
+- There are some installations that are missing (televisions)
+
+### Feelings
+
+- The museum is really long to fully explore, it took me 2 hours to read all the data till the half of the museum, I have to go again to finish it
+- I sometimes felt lost due to the paths being confusing on where to go, it missed some signs to let people understand.
+
