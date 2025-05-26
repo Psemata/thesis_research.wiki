@@ -8,8 +8,8 @@ To understand how the Museum's design, scenography, and interactive strategies a
 
 ##### Questions
 
-1. Quelle est la tranche d'âge des visiteurs du laténium ?
-2. Est-ce que l'exposition permanente risque de prochainement changer ou se mettre à jour ?
+1. Quelle sont les tranches d'âge des visiteurs du laténium ?
+2. Est-ce que l'exposition permanente compte changer un jour ?
 3. Selon vous, quel rôle joue le Laténium dans l’éveil de la curiosité chez les visiteurs qui, au départ, ne sont pas forcément intéressés par l’archéologie ou par l'histoire ?
 4. Est-ce que la motivation à apprendre — notamment l’apprentissage autonome ou intrinsèque — est un objectif pris en compte lors de la conception des expositions ?
 5. Avez-vous observé certains profils de visiteurs (enfants, adultes, touristes…) qui s’engagent plus spontanément que d’autres ? Qu’est-ce qui, selon vous, favorise cet engagement ?
