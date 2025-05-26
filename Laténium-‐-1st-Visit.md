@@ -58,7 +58,7 @@
 
 - There are some installations that are missing (televisions)
 
-### Feelings
+### Feelings
 
 - The museum is really long to fully explore, it took me 2 hours to read all the data till the half of the museum, I have to go again to finish it
 - I sometimes felt lost due to the paths being confusing on where to go, it missed some signs to let people understand.
